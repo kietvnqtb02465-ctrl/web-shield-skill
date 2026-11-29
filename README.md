@@ -1,7 +1,7 @@
-# web-shield-skill
+<!-- markdownlint-disable MD033 MD041 -->
 
 <p align="center">
-  <img src="assets/web-shield-banner.png" width="840" alt="web-shield-skill: Static build protection for your AI coding agent. 4 defense layers, 70+ coding agents, zero dependencies.">
+  <img src="assets/web-shield-banner.png" width="880" alt="web-shield-skill: Static build protection for AI coding agents. Strip source maps, lock hostnames, and encrypt 3D and JSON assets before deployment.">
 </p>
 
 An [Agent Skill](https://agentskills.io) and standalone Node.js CLI for hardening static web builds (`dist/`, `out/`, `build/`) before deployment. It deletes source maps, injects a polymorphic hostname check, encrypts `.glb` and `.json` assets with AES-256-GCM, and tests the output inside `node:vm`.
