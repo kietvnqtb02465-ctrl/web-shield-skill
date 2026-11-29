@@ -64,10 +64,10 @@ node skills/web-shield/scripts/shield.mjs \
 ```
 
 Useful flags:
-- `--action blank|redirect|overlay` — Behavior on unauthorized domains (`--redirect-url https://example.com` when using `redirect`).
-- `--in-place` — Modifies `--input` build directory directly instead of creating a copy.
-- `--obfuscate-ast` — Hooks into `javascript-obfuscator` automatically if installed in the project.
-- `--anti-bot` — Blocks `navigator.webdriver` / headless automation while preserving major search engine bots.
+- `--action blank|redirect|overlay`: Behavior on unauthorized domains (`--redirect-url https://example.com` when using `redirect`).
+- `--in-place`: Modifies `--input` build directory directly instead of creating a copy.
+- `--obfuscate-ast`: Hooks into `javascript-obfuscator` automatically if installed in the project.
+- `--anti-bot`: Blocks `navigator.webdriver` / headless automation while preserving major search engine bots.
 
 ### Step 4: Verify Output Integrity
 
