@@ -1,4 +1,4 @@
-<!-- markdownlint-disable MD033 MD041 -->
+# web-shield-skill
 
 <p align="center">
   <img src="assets/web-shield-banner.png" width="880" alt="web-shield-skill: Static build protection for AI coding agents. Strip source maps, lock hostnames, and encrypt 3D and JSON assets before deployment.">
