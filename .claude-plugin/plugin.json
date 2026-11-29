@@ -1,0 +1,19 @@
+{
+  "name": "web-shield-skill",
+  "version": "1.0.0",
+  "description": "Agent Skill & zero-dependency CLI to harden static web builds against scraping, source-map leaks, unauthorized domain rehosting, and 3D/JSON asset theft.",
+  "author": {
+    "name": "kietvnqtb02465-ctrl"
+  },
+  "homepage": "https://github.com/kietvnqtb02465-ctrl/web-shield-skill",
+  "repository": "https://github.com/kietvnqtb02465-ctrl/web-shield-skill",
+  "license": "MIT",
+  "keywords": [
+    "web-security",
+    "static-site",
+    "domain-lock",
+    "anti-scraping",
+    "webgl",
+    "agent-skills"
+  ]
+}

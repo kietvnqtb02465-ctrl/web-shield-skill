@@ -1,0 +1,28 @@
+{
+  "name": "web-shield-skill",
+  "displayName": "Web Shield",
+  "version": "1.0.0",
+  "description": "Agent Skill & zero-dependency CLI to harden static web builds against scraping, source-map leaks, unauthorized domain rehosting, and 3D/JSON asset theft.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Shield my ./dist static build for example.com using balanced mode and verify the output.",
+    "Protect my Three.js WebGL showcase in ./dist with strict AES-256-GCM asset vaulting for demo.studio.io.",
+    "Audit my Next.js static export in ./out for leaked source maps and apply domain-lock protection."
+  ],
+  "author": {
+    "name": "kietvnqtb02465-ctrl",
+    "url": "https://github.com/kietvnqtb02465-ctrl"
+  },
+  "homepage": "https://github.com/kietvnqtb02465-ctrl/web-shield-skill",
+  "repository": "https://github.com/kietvnqtb02465-ctrl/web-shield-skill",
+  "license": "MIT",
+  "keywords": [
+    "web-security",
+    "static-site",
+    "domain-lock",
+    "anti-scraping",
+    "webgl",
+    "obfuscation",
+    "agent-skills"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "web-shield-skill",
+  "version": "1.0.0",
+  "description": "Agent Skill & zero-dependency CLI to harden static web builds against scraping, source-map leaks, unauthorized domain rehosting, and asset theft.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "web-shield": "./skills/web-shield/scripts/shield.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node tests/validate-skill.mjs",
+    "check": "node tests/validate-skill.mjs && node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "agent-skills",
+    "static-site",
+    "security",
+    "domain-lock",
+    "obfuscation",
+    "anti-scraping",
+    "webgl",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor",
+    "opencode"
+  ]
+}

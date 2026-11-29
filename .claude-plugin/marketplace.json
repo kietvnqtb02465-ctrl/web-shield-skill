@@ -1,0 +1,16 @@
+{
+  "name": "web-shield-skill",
+  "description": "Static website protection & anti-clone Agent Skill",
+  "owner": {
+    "name": "kietvnqtb02465-ctrl"
+  },
+  "plugins": [
+    {
+      "name": "web-shield-skill",
+      "source": "./",
+      "description": "Hardens compiled static builds (Vite, Next.js, Astro, WebGL) with source-map purging, polymorphic domain-lock, AES-256-GCM asset vaulting, and automated verification.",
+      "category": "security",
+      "tags": ["security", "static-site", "domain-lock", "webgl", "anti-scraping"]
+    }
+  ]
+}

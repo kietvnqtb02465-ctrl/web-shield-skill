@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #09090b;
+  color: #fafafa;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+.card {
+  background: #18181b;
+  border: 1px solid #27272a;
+  border-radius: 12px;
+  padding: 24px 32px;
+  max-width: 560px;
+}
+/*# sourceMappingURL=styles.css.map */

@@ -1,0 +1,6 @@
+{
+  "sceneName": "Orbital Turret Prototype",
+  "shaderPreset": "anisotropic-iridescent-v3",
+  "cameraFov": 42,
+  "proprietaryRigNodes": 128
+}
